@@ -15,11 +15,18 @@ An educational analysis exploring relationships between selected health indicato
 - Create clear charts and communicate analytical limitations.
 - Demonstrate an Excel-based educational scoring workflow.
 
+## Dashboard preview
+
+![Cardiovascular analysis preview](./dashboard-preview.svg)
+
+This is a static preview based on synthetic data, not a clinical report or exported Excel screenshot.
+
 ## Project assets
 
 - [Synthetic cardiovascular dataset](./data/synthetic_cardiovascular_records.csv)
 - [PostgreSQL analysis queries](./sql/analysis.sql)
 - [Excel analysis and scoring guide](./documentation/excel_analysis_guide.md)
+- [Validation summary](./documentation/validation_summary.md)
 
 ## Analysis plan
 
