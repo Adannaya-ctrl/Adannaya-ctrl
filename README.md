@@ -43,6 +43,13 @@ I bring practical experience supporting sales operations in a fintech environmen
 - Power BI data modelling, DAX and dashboard development
 - Python for data analysis
 
+## Build and execution guides
+
+- [Power BI Desktop build pack](./power-bi/desktop-build-pack.md) — model relationships, DAX measures, interactive report page layouts and QA steps for all four projects.
+- [PostgreSQL execution and validation runbook](./postgresql/execution-validation-runbook.md) — schema/import commands, analysis execution steps, expected row counts and evidence checklist.
+
+**Implementation status:** The guides and source files are published. The interactive PBIX reports still need to be created and saved from Power BI Desktop, and the PostgreSQL scripts still need to be run on a PostgreSQL server. Neither runtime task is represented as completed yet.
+
 ## Application resources
 
 - [International remote job application evidence kit](./profile/international-remote-job-evidence-kit.md)
