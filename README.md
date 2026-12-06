@@ -43,6 +43,10 @@ I bring practical experience supporting sales operations in a fintech environmen
 - Power BI data modelling, DAX and dashboard development
 - Python for data analysis
 
+## Application resources
+
+- [International remote job application evidence kit](./profile/international-remote-job-evidence-kit.md)
+
 ## Career interests
 
 Open to remote and international opportunities in **Data Analytics, Business Intelligence, Sales Operations Analytics and Reporting Analytics**.
