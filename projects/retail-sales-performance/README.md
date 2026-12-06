@@ -40,3 +40,6 @@ This is a static portfolio preview built from the synthetic sample data, not an 
 ## Data integrity
 
 All transaction records are synthetic. The displayed values are illustrative and do not represent a real retailer's financial results.
+
+- [PostgreSQL schema](./sql/schema.sql)
+- [Power BI dashboard build guide](./power-bi/dashboard_build_guide.md)
