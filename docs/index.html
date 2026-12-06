@@ -61,7 +61,7 @@ table(rows,[['patient_id','Record'],['age','Age'],['sex','Sex'],['resting_bp','R
 const note=document.getElementById('cardioInsights');
 let caveat=document.getElementById('cardioCaveat');
 if(!caveat){caveat=document.createElement('div');caveat.id='cardioCaveat';caveat.className='notice';note.insertAdjacentElement('afterend',caveat)}
-caveat.innerHTML='<b>How to interpret this page:</b> “Elevated BP” is an exploratory flag using resting_bp ≥140 in this synthetic dataset; it is not a clinical hypertension diagnosis. The dataset has a fasting_blood_sugar Yes/No field, not a diabetes diagnosis, so this is a glucose-flag comparison rather than a diabetes analysis. The outcome field is a dataset label, not a verified heart attack diagnosis. These records are for educational exploration and are not suitable for medical conclusions.';
+caveat.innerHTML='<b>How to interpret this page:</b> “Elevated BP” is an exploratory flag using resting_bp ≥140 in this dataset; it is not a clinical hypertension diagnosis. The dataset has a fasting_blood_sugar Yes/No field, not a diabetes diagnosis, so this is a glucose-flag comparison rather than a diabetes analysis. The outcome field is a dataset label, not a verified heart attack diagnosis. These records are for educational exploration and are not suitable for medical conclusions.';
 }
 document.querySelectorAll('#tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#tabs button').forEach(x=>x.classList.remove('active'));b.classList.add('active');state.view=b.dataset.view;render()}));render();
 </script></body></html>
