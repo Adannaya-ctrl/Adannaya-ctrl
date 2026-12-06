@@ -11,7 +11,7 @@ An educational analysis exploring relationships between selected health indicato
 
 - Inspect data quality, missing values and variable distributions.
 - Explore patterns across demographic and clinical-style indicators.
-- Compare indicator distributions across the synthetic outcome label.
+- Compare elevated resting-BP and fasting-glucose flags against the synthetic outcome label.\n- Examine elevated resting-BP prevalence across age bands.\n- Compare synthetic outcome rates across typical, atypical, non-anginal and asymptomatic chest-pain categories.\n- Distinguish synthetic outcome labels from mortality: the dataset contains no death records.
 - Create clear charts and communicate analytical limitations.
 - Demonstrate an Excel-based educational scoring workflow.
 
@@ -19,7 +19,7 @@ An educational analysis exploring relationships between selected health indicato
 
 ![Cardiovascular analysis preview](./dashboard-preview.svg)
 
-This is a static preview based on synthetic data, not a clinical report or exported Excel screenshot.
+The [live interactive portfolio dashboard](https://adannaya-ctrl.github.io/Adannaya-ctrl/) includes age-band BP analysis, BP/glucose-flag comparisons, chest-pain outcome rates and a clear mortality-data limitation. This is an exploratory synthetic-data dashboard, not a clinical report.
 
 ## Project assets
 
@@ -43,6 +43,6 @@ This is an educational data-analysis project, not a clinical tool. The records a
 
 ## Current status
 
-Synthetic dataset, SQL exploration and Excel analysis guide are included. Further dashboard and visual analysis can be added as the project develops.
+Synthetic dataset, SQL exploration and Excel analysis guide are included. The cardiovascular section of the interactive portfolio dashboard has been expanded with exploratory risk-factor and age analysis. Native Power BI authoring and live PostgreSQL execution remain separate tasks.
 
 - [PostgreSQL schema](./sql/schema.sql)
