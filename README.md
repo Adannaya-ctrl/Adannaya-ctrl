@@ -1,47 +1,56 @@
 # Hi, I'm Adannaya
 
-### Data Analyst | SQL • Excel • Power BI
+### Data Analyst | Excel • SQL • Power BI • VBA
 
-I turn business data into clear insights that support better decisions. My interests include business intelligence, sales and operational analytics, performance measurement, and data-driven problem-solving.
+I turn business data into clear insights that support better decisions. My focus is business intelligence, sales and operational analytics, performance measurement, spreadsheet automation and data-driven problem-solving.
 
-I bring practical experience working with sales and operations data in a fintech environment, including deployment tracking, KPI monitoring, performance reporting, and forecasting support. I enjoy translating operational questions into structured analysis and useful dashboards.
+I bring practical experience supporting sales operations in a fintech environment, including POS deployment tracking, merchant onboarding monitoring, KPI reporting, performance analysis and forecasting support. I combine that business context with hands-on work in Excel, PostgreSQL, Power BI and VBA.
 
----
+## Technical toolkit
 
-## Core skills
+- **Spreadsheets & automation:** Microsoft Excel, advanced formulas, data cleaning, VBA macros
+- **SQL & databases:** PostgreSQL, joins, aggregations, CTEs, business analysis
+- **Business intelligence:** Power BI, dashboard design, KPI reporting, data storytelling
+- **Business domains:** Fintech operations, sales performance, transaction risk review, retail analytics
 
-- **Data analysis:** Excel, data cleaning, exploratory analysis, KPI reporting
-- **SQL:** PostgreSQL, querying, joins, aggregations, business analysis
-- **Business intelligence:** Power BI, dashboard design, data storytelling
-- **Analytics focus:** Sales performance, operational efficiency, deployment trends, forecasting
+## Featured analytics projects
 
-## Featured projects
-
-| Project | Tools | What it explores |
+| Project | Tools | Evidence |
 |---|---|---|
-| [Fintech Deployment & Sales Intelligence](./projects/fintech-deployment-sales-intelligence/) | Excel, PostgreSQL, Power BI | POS deployment trends, regional performance, operational KPIs and forecasting concepts |
-| [Cardiovascular Risk Analysis](./projects/cardiovascular-risk-analysis/) | Excel, statistics | Exploratory analysis of cardiovascular risk indicators and an educational risk-classification exercise |
-| [Retail Sales Performance](./projects/retail-sales-performance/) | PostgreSQL, Power BI | Revenue trends, product performance, customer and regional analysis |
+| [Fintech Deployment & Sales Intelligence](./projects/fintech-deployment-sales-intelligence/) | Excel, PostgreSQL, Power BI | Synthetic POS dataset, SQL analysis, validation checks and dashboard preview |
+| [Excel VBA Fraud Detection & Risk Scoring](./projects/excel-vba-fraud-detection/) | Excel, VBA, SQL | Importable VBA module, 500 synthetic transactions, rule documentation and validation report |
+| [Cardiovascular Risk Analysis](./projects/cardiovascular-risk-analysis/) | Excel, SQL | Synthetic health-indicator dataset, exploratory queries and educational scoring exercise |
+| [Retail Sales Performance](./projects/retail-sales-performance/) | PostgreSQL, Power BI | 600 synthetic order records, SQL business analysis, validation summary and dashboard preview |
 
-> **Data integrity note:** Project datasets created specifically for this portfolio are synthetic or sourced from clearly identified public datasets. Synthetic data is used for demonstration and does not represent actual OPay, employer, merchant, customer, or confidential business records. Portfolio case studies are independent demonstrations and should not be interpreted as published company results.
+## How I approach analytics
 
-## What I bring
+1. Start with a business question and define useful measures.
+2. Check data quality, grain, missing values and assumptions.
+3. Analyse with SQL or Excel and validate calculations.
+4. Present the results in a clear dashboard or concise report.
+5. Explain what the evidence supports, including limitations.
 
-- Experience supporting sales operations through structured reporting and KPI tracking.
-- Understanding of how field activity, merchant onboarding and POS deployment affect business performance.
-- Ability to investigate performance gaps and communicate findings in a practical business context.
-- A growing analytical toolkit spanning spreadsheets, relational databases and BI reporting.
+## Professional strengths
 
-## Currently developing
+- Sales operations reporting and KPI monitoring in a fintech environment.
+- Understanding of merchant onboarding, POS deployment and field-sales performance.
+- Translating operational questions into structured analysis.
+- Building repeatable spreadsheet workflows and automated exception reviews.
 
-- Stronger PostgreSQL skills and more advanced analytical SQL
-- Power BI data modelling, DAX and dashboard design
+## Currently strengthening
+
+- Advanced PostgreSQL and analytical SQL
+- Power BI data modelling, DAX and dashboard development
 - Python for data analysis
 
-## Explore my work
+## Career interests
 
-Browse the project folders above for project objectives, methodology, queries, data notes and findings. I am continuously improving this portfolio as I develop and document more end-to-end analytics projects.
+Open to remote and international opportunities in **Data Analytics, Business Intelligence, Sales Operations Analytics and Reporting Analytics**.
+
+## Data transparency
+
+All portfolio datasets created for demonstration are synthetic. They do not represent actual OPay, employer, merchant, customer, patient or transaction records. Any public dataset used in a future project will be attributed. Simulated results are clearly labelled and are not presented as company outcomes or production model performance.
 
 ---
 
-*Open to remote and international opportunities in data analytics, business intelligence and sales/operations analytics.*
+*Thank you for visiting my portfolio. I welcome opportunities to contribute analytical thinking, business context and reliable reporting to distributed teams.*
