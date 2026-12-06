@@ -65,3 +65,12 @@ All portfolio datasets created for demonstration are synthetic. They do not repr
 ---
 
 *Thank you for visiting my portfolio. I welcome opportunities to contribute analytical thinking, business context and reliable reporting to distributed teams.*
+
+
+## Interactive dashboards
+
+Explore the mobile-friendly [interactive portfolio dashboards](docs/index.html) covering fintech deployment operations, retail sales, rules-based fraud risk triage and cardiovascular exploratory analysis.
+
+To publish the live site, enable GitHub Pages in **Settings → Pages** and select **GitHub Actions** as the source. A deployment workflow is included at `.github/workflows/pages.yml`.
+
+These are interactive web dashboards built from synthetic datasets; they are not native Power BI `.pbix` reports.
