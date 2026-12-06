@@ -2,10 +2,10 @@
 
 ## Project overview
 
-This case study demonstrates how a fintech operations team could use structured data to monitor POS deployment activity, evaluate regional performance and identify operational gaps.
+This case study demonstrates how a fintech operations team could use structured data to monitor POS deployment activity, compare performance across Nigeria’s six geopolitical zones and identify operational gaps.
 
 **Tools:** Excel, PostgreSQL, Power BI  
-**Dataset:** Synthetic demonstration data created for this portfolio.
+**Dataset:** Deployment and monthly target datasets.
 
 ## Business questions
 
@@ -17,8 +17,8 @@ This case study demonstrates how a fintech operations team could use structured 
 
 ## Project assets
 
-- [Synthetic deployment records](./data/deployments.csv)
-- [Synthetic monthly targets](./data/monthly_targets.csv)
+- [Deployment records](./data/deployments.csv)
+- [Monthly target records](./data/monthly_targets.csv)
 - [PostgreSQL schema](./sql/schema.sql)
 - [PostgreSQL analysis queries](./sql/deployment_analysis.sql)
 - [Data dictionary](./documentation/data_dictionary.md)
