@@ -2,40 +2,41 @@
 
 ## Project overview
 
-A business intelligence case study using retail transaction data to understand revenue patterns, product performance, customer behaviour and regional contribution.
+A business intelligence case study using synthetic retail transaction data to understand revenue patterns, product performance, customer behaviour and regional contribution.
 
-**Tools:** PostgreSQL, Power BI.
+**Tools:** PostgreSQL, Power BI.  
+**Dataset:** 600 fictional order records generated for this portfolio.
 
 ## Business questions
 
-1. What are total sales and order volumes over time?
+1. What are total sales and order volumes?
 2. Which products and categories contribute most to revenue?
 3. Which regions generate the highest sales?
-4. How does average order value vary by month or category?
+4. What is the average order value?
 5. Which patterns could inform commercial planning?
 
-## Planned workflow
+## Project assets
 
-- Identify and document a suitable public dataset.
-- Clean and validate transaction records.
-- Load the data into PostgreSQL.
-- Write SQL queries for sales, product, customer and time-based analysis.
-- Build a Power BI report with KPI cards, trend charts and drill-down views.
-- Summarise findings and recommendations supported by the data.
+- [Synthetic retail orders](./data/synthetic_retail_orders.csv)
+- [PostgreSQL analysis queries](./sql/retail_analysis.sql)
+- [Data dictionary and dashboard guide](./documentation/data_dictionary_dashboard_guide.md)
+- [Validation summary](./documentation/validation_summary.md)
+
+## Dashboard preview
+
+![Retail sales dashboard preview](./dashboard-preview.svg)
+
+This is a static portfolio preview built from the synthetic sample data, not an exported Power BI screenshot or a native PBIX report.
 
 ## Example metrics
 
-- Total revenue
+- Total net revenue
 - Number of orders
+- Units sold
 - Average order value
 - Revenue by product/category
-- Monthly revenue growth
-- Customer purchase frequency, where supported by the dataset
+- Regional revenue contribution
 
 ## Data integrity
 
-The final project will identify its public dataset source and relevant usage terms. No invented business findings will be presented as real results.
-
-## Current status
-
-Project brief created. Dataset selection, SQL analysis and dashboard development are pending.
+All transaction records are synthetic. The displayed values are illustrative and do not represent a real retailer's financial results.
