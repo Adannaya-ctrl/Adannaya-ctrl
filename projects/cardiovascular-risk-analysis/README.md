@@ -44,3 +44,5 @@ This is an educational data-analysis project, not a clinical tool. The records a
 ## Current status
 
 Synthetic dataset, SQL exploration and Excel analysis guide are included. Further dashboard and visual analysis can be added as the project develops.
+
+- [PostgreSQL schema](./sql/schema.sql)
