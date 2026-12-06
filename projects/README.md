@@ -1,11 +1,12 @@
 # Portfolio projects
 
-This folder contains independent analytics case studies designed to demonstrate practical business analysis, SQL, Excel and Power BI skills.
+Four independent case studies demonstrating analytics, business intelligence and spreadsheet automation.
 
-| Folder | Focus | Tools |
+| Project | Tools | Main deliverables |
 |---|---|---|
-| fintech-deployment-sales-intelligence | Fintech operations and deployment KPIs | Excel, PostgreSQL, Power BI |
-| cardiovascular-risk-analysis | Exploratory health data analysis | Excel |
-| retail-sales-performance | Retail and commercial performance | PostgreSQL, Power BI |
+| [Fintech Deployment & Sales Intelligence](./fintech-deployment-sales-intelligence/) | Excel, PostgreSQL, Power BI | Synthetic data, SQL queries, validation summary, dashboard preview |
+| [Excel VBA Fraud Detection & Risk Scoring](./excel-vba-fraud-detection/) | Excel, VBA, SQL | VBA module, synthetic transactions, rule logic, validation report |
+| [Cardiovascular Risk Analysis](./cardiovascular-risk-analysis/) | Excel, PostgreSQL | Synthetic dataset, SQL exploration, Excel scoring guide |
+| [Retail Sales Performance](./retail-sales-performance/) | PostgreSQL, Power BI | Synthetic retail dataset, SQL analysis, validation summary, dashboard preview |
 
-All synthetic datasets will be labelled as synthetic. Public datasets will include their source and relevant licence or usage notes. No confidential employer or customer data is included.
+All synthetic datasets are explicitly labelled. They are for portfolio demonstration only and are not actual company, customer, patient or transaction data.
