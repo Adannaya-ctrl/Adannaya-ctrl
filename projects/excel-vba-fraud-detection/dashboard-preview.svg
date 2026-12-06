@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<rect width="1200" height="720" fill="#f3f6fb"/>
+<rect x="0" y="0" width="1200" height="104" fill="#13243a"/>
+<text x="54" y="48" fill="#ffffff" font-family="Arial" font-size="27" font-weight="700">Transaction Risk Review</text>
+<text x="54" y="78" fill="#b9c8dc" font-family="Arial" font-size="14">Excel VBA rules-based triage • 500 synthetic transactions</text>
+<rect x="54" y="135" width="250" height="112" rx="12" fill="#ffffff" stroke="#dce4ef"/>
+<text x="74" y="174" fill="#5c6b7e" font-family="Arial" font-size="14">Transactions</text>
+<text x="74" y="216" fill="#13243a" font-family="Arial" font-size="30" font-weight="700">500</text><rect x="334" y="135" width="250" height="112" rx="12" fill="#ffffff" stroke="#dce4ef"/>
+<text x="354" y="174" fill="#5c6b7e" font-family="Arial" font-size="14">High-risk alerts</text>
+<text x="354" y="216" fill="#13243a" font-family="Arial" font-size="30" font-weight="700">21</text><rect x="614" y="135" width="250" height="112" rx="12" fill="#ffffff" stroke="#dce4ef"/>
+<text x="634" y="174" fill="#5c6b7e" font-family="Arial" font-size="14">Medium-risk</text>
+<text x="634" y="216" fill="#13243a" font-family="Arial" font-size="30" font-weight="700">20</text><rect x="894" y="135" width="250" height="112" rx="12" fill="#ffffff" stroke="#dce4ef"/>
+<text x="914" y="174" fill="#5c6b7e" font-family="Arial" font-size="14">Low-risk</text>
+<text x="914" y="216" fill="#13243a" font-family="Arial" font-size="30" font-weight="700">459</text>
+<rect x="54" y="278" width="690" height="370" rx="12" fill="#ffffff" stroke="#dce4ef"/>
+<text x="82" y="319" fill="#13243a" font-family="Arial" font-size="19" font-weight="700">Risk band distribution</text>
+<text x="82" y="380" fill="#455468" font-family="Arial" font-size="13">High</text><rect x="280" y="362" width="390" height="24" rx="5" fill="#e9eef5"/><rect x="280" y="362" width="17.84313725490196" height="24" rx="5" fill="#2878c7"/><text x="690" y="380" text-anchor="end" fill="#455468" font-family="Arial" font-size="12">21</text><text x="82" y="433" fill="#455468" font-family="Arial" font-size="13">Medium</text><rect x="280" y="415" width="390" height="24" rx="5" fill="#e9eef5"/><rect x="280" y="415" width="16.99346405228758" height="24" rx="5" fill="#2878c7"/><text x="690" y="433" text-anchor="end" fill="#455468" font-family="Arial" font-size="12">20</text><text x="82" y="486" fill="#455468" font-family="Arial" font-size="13">Low</text><rect x="280" y="468" width="390" height="24" rx="5" fill="#e9eef5"/><rect x="280" y="468" width="390" height="24" rx="5" fill="#2878c7"/><text x="690" y="486" text-anchor="end" fill="#455468" font-family="Arial" font-size="12">459</text>
+<rect x="772" y="278" width="374" height="370" rx="12" fill="#ffffff" stroke="#dce4ef"/>
+<text x="800" y="319" fill="#13243a" font-family="Arial" font-size="19" font-weight="700">Evaluation snapshot</text>
+<text x="800" y="380" fill="#455468" font-family="Arial" font-size="13">True positives</text><rect x="920" y="362" width="170" height="24" rx="5" fill="#e9eef5"/><rect x="920" y="362" width="170" height="24" rx="5" fill="#24a18a"/><text x="1116" y="380" text-anchor="end" fill="#455468" font-family="Arial" font-size="12">21</text><text x="800" y="433" fill="#455468" font-family="Arial" font-size="13">Missed positives</text><rect x="920" y="415" width="170" height="24" rx="5" fill="#e9eef5"/><rect x="920" y="415" width="64.76190476190476" height="24" rx="5" fill="#24a18a"/><text x="1116" y="433" text-anchor="end" fill="#455468" font-family="Arial" font-size="12">8</text><text x="800" y="486" fill="#455468" font-family="Arial" font-size="13">False alerts</text><rect x="920" y="468" width="170" height="24" rx="5" fill="#e9eef5"/><rect x="920" y="468" width="3" height="24" rx="5" fill="#24a18a"/><text x="1116" y="486" text-anchor="end" fill="#455468" font-family="Arial" font-size="12">0</text>
+<text x="54" y="688" fill="#758398" font-family="Arial" font-size="12">Illustrative portfolio dashboard preview • Synthetic data • Not an exported Power BI screenshot</text>
+</svg>
