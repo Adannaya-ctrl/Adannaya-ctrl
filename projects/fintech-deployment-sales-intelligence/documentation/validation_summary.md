@@ -10,6 +10,8 @@
 - Activation rate: 70.00%
 - Monthly target rows: 128
 - Total synthetic monthly target units: 1525
+- Actual deployment count / target units: 160 / 1,525
+- Overall target achievement: 10.49%
 
 ## Monthly deployment counts
 - 2026-01: 20
