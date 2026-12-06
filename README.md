@@ -45,7 +45,7 @@ I bring practical experience supporting sales operations in a fintech environmen
 
 ## Build and execution guides
 
-- [Power BI Desktop build pack](./power-bi/desktop-build-pack.md) — model relationships, DAX measures, interactive report page layouts and QA steps for all four projects.
+- [Power BI Desktop build pack](./power-bi/desktop-build-pack.md) — model relationships, DAX measures, interactive report page layouts and QA steps for all four projects.\n- [DAX measures reference](./power-bi/dax-measures-reference.md) — reusable measures for deployment, retail, fraud evaluation and cardiovascular exploration.
 - [PostgreSQL execution and validation runbook](./postgresql/execution-validation-runbook.md) — schema/import commands, analysis execution steps, expected row counts and evidence checklist.
 
 **Implementation status:** The guides and source files are published. The interactive PBIX reports still need to be created and saved from Power BI Desktop, and the PostgreSQL scripts still need to be run on a PostgreSQL server. Neither runtime task is represented as completed yet.
@@ -69,7 +69,7 @@ All portfolio datasets created for demonstration are synthetic. They do not repr
 
 ## Interactive dashboards
 
-Explore the mobile-friendly [interactive portfolio dashboards](docs/index.html) covering fintech deployment operations, retail sales, rules-based fraud risk triage and cardiovascular exploratory analysis.
+Explore the mobile-friendly [interactive portfolio dashboards](docs/index.html) covering fintech deployment operations, retail sales, rules-based fraud risk triage and cardiovascular exploratory analysis. The fraud report includes a full-dataset confusion matrix, precision, recall, specificity and F1 score; the risk-band filter applies to the review queue without distorting the overall evaluation metrics.
 
 To publish the live site, enable GitHub Pages in **Settings → Pages** and select **GitHub Actions** as the source. A deployment workflow is included at `.github/workflows/pages.yml`.
 
