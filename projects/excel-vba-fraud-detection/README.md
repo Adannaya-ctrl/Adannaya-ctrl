@@ -38,3 +38,5 @@ Risk bands: Low (0–29), Medium (30–59), High (60–100). High-risk records a
 The score is a rules-based prioritisation indicator, not a probability of fraud. A flagged record is not proof of wrongdoing. The synthetic label is used only for offline evaluation and is not used by the VBA scoring macro. Results from artificial data are not evidence of production fraud-detection performance.
 
 All records are fictional and do not contain actual payment, merchant, customer or employer data.
+
+- [PostgreSQL schema](./sql/schema.sql)
