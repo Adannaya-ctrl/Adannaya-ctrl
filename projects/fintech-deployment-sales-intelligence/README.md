@@ -40,4 +40,4 @@ This is a static portfolio preview built from the synthetic sample data, not an 
 
 ## Important data note
 
-All records are synthetic and do not represent actual OPay records, merchant information, staff performance, targets or company results. The scenario is inspired by general fintech sales-operations questions, not a reproduction of confidential employer data.
+All records are synthetic demonstration data. They are not real fintech data and do not represent any actual company's merchants, employees, targets, transactions, operations or performance.
