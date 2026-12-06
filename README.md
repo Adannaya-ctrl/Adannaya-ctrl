@@ -60,7 +60,7 @@ Open to remote and international opportunities in **Data Analytics, Business Int
 
 ## Data transparency
 
-All portfolio datasets created for demonstration are synthetic. They do not represent actual OPay, employer, merchant, customer, patient or transaction records. Any public dataset used in a future project will be attributed. Simulated results are clearly labelled and are not presented as company outcomes or production model performance.
+All portfolio datasets created for demonstration are synthetic. They are not real fintech or employer data and do not represent actual merchant, customer, patient or transaction records. Any public dataset used in a future project will be attributed. Simulated results are clearly labelled and are not presented as company outcomes or production model performance.
 
 ---
 
