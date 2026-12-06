@@ -70,7 +70,3 @@ All portfolio datasets created for demonstration are synthetic. They are not rea
 ## Interactive dashboards
 
 Explore the mobile-friendly [interactive portfolio dashboards](docs/index.html) covering fintech deployment operations, retail sales, rules-based fraud risk triage and cardiovascular exploratory analysis. The fraud report includes a full-dataset confusion matrix, precision, recall, specificity and F1 score; the risk-band filter applies to the review queue without distorting the overall evaluation metrics.
-
-To publish the live site, enable GitHub Pages in **Settings → Pages** and select **GitHub Actions** as the source. A deployment workflow is included at `.github/workflows/pages.yml`.
-
-These are interactive web dashboards built from synthetic datasets; they are not native Power BI `.pbix` reports.
