@@ -17,9 +17,9 @@ I bring practical experience supporting sales operations in a fintech environmen
 
 | Project | Tools | Evidence |
 |---|---|---|
-| [Fintech Deployment & Sales Intelligence](./projects/fintech-deployment-sales-intelligence/) | Excel, PostgreSQL, Power BI | Synthetic POS dataset, SQL analysis, validation checks and dashboard preview |
-| [Excel VBA Fraud Detection & Risk Scoring](./projects/excel-vba-fraud-detection/) | Excel, VBA, SQL | Importable VBA module, 500 synthetic transactions, rule documentation and validation report |
-| [Cardiovascular Risk Analysis](./projects/cardiovascular-risk-analysis/) | Excel, SQL | Synthetic health-indicator dataset, exploratory queries and educational scoring exercise |
+| [Fintech Deployment & Sales Intelligence](./projects/fintech-deployment-sales-intelligence/) | Excel, PostgreSQL, Power BI |POS dataset, SQL analysis, validation checks and dashboard preview |
+| [Excel VBA Fraud Detection & Risk Scoring](./projects/excel-vba-fraud-detection/) | Excel, VBA, SQL | Importable VBA module, 500 transactions, rule documentation and validation report |
+| [Cardiovascular Risk Analysis](./projects/cardiovascular-risk-analysis/) | Excel, SQL | health-indicator dataset, exploratory queries and educational scoring exercise |
 | [Retail Sales Performance](./projects/retail-sales-performance/) | PostgreSQL, Power BI | 600 synthetic order records, SQL business analysis, validation summary and dashboard preview |
 
 ## How I approach analytics
