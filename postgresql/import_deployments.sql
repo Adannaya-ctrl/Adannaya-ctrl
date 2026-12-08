@@ -1,9 +1,7 @@
 -- Load 160 portfolio dataset records into portfolio.deployments
 -- Source CSV: projects/fintech-deployment-sales-intelligence/data/deployments.csv
 -- Safe to re-run: duplicate primary keys are ignored.
-SET search_path TO portfolio;
-
-INSERT INTO deployments (deployment_id, deployment_date, region, sales_team, activation_status) VALUES
+INSERT INTO portfolio.deployments (deployment_id, deployment_date, region, sales_team, activation_status) VALUES
   ('1', '2026-01-08', 'North Central', 'Team Charlie', 'Activated'),
   ('2', '2026-02-15', 'North East', 'Team Alpha', 'Activated'),
   ('3', '2026-03-22', 'North West', 'Team Charlie', 'Pending'),
@@ -56,7 +54,7 @@ INSERT INTO deployments (deployment_id, deployment_date, region, sales_team, act
   ('50', '2026-02-27', 'North East', 'Team Delta', 'Activated')
 ON CONFLICT DO NOTHING;
 
-INSERT INTO deployments (deployment_id, deployment_date, region, sales_team, activation_status) VALUES
+INSERT INTO portfolio.deployments (deployment_id, deployment_date, region, sales_team, activation_status) VALUES
   ('51', '2026-03-07', 'North West', 'Team Bravo', 'Activated'),
   ('52', '2026-04-14', 'South East', 'Team Delta', 'Activated'),
   ('53', '2026-05-21', 'South South', 'Team Bravo', 'Pending'),
@@ -109,7 +107,7 @@ INSERT INTO deployments (deployment_id, deployment_date, region, sales_team, act
   ('100', '2026-04-26', 'South East', 'Team Charlie', 'Activated')
 ON CONFLICT DO NOTHING;
 
-INSERT INTO deployments (deployment_id, deployment_date, region, sales_team, activation_status) VALUES
+INSERT INTO portfolio.deployments (deployment_id, deployment_date, region, sales_team, activation_status) VALUES
   ('101', '2026-05-06', 'South South', 'Team Alpha', 'Activated'),
   ('102', '2026-06-13', 'South West', 'Team Charlie', 'Activated'),
   ('103', '2026-07-20', 'North Central', 'Team Alpha', 'Pending'),
@@ -162,7 +160,7 @@ INSERT INTO deployments (deployment_id, deployment_date, region, sales_team, act
   ('150', '2026-06-25', 'South West', 'Team Bravo', 'Activated')
 ON CONFLICT DO NOTHING;
 
-INSERT INTO deployments (deployment_id, deployment_date, region, sales_team, activation_status) VALUES
+INSERT INTO portfolio.deployments (deployment_id, deployment_date, region, sales_team, activation_status) VALUES
   ('151', '2026-07-05', 'North Central', 'Team Delta', 'Activated'),
   ('152', '2026-08-12', 'North East', 'Team Bravo', 'Activated'),
   ('153', '2026-01-19', 'North West', 'Team Delta', 'Pending'),
